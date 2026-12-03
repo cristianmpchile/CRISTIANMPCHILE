@@ -1,0 +1,6 @@
+# Fichas de clientes reales: confidenciales, nunca al repositorio
+expert/clientes/*
+!expert/clientes/ejemplo.json
+
+__pycache__/
+*.pyc
