@@ -1,0 +1,48 @@
+{
+  "nombre": "Transportes Ejemplo SpA",
+  "tipo": "empresa",
+  "rut": "76.000.000-0",
+  "contacto": {
+    "telefono": "+56 9 0000 0000",
+    "email": "contacto@ejemplo.cl"
+  },
+  "region": "Metropolitana",
+  "necesidad": {
+    "tipo": "capital_trabajo",
+    "monto": 60000000,
+    "plazo_meses": 24,
+    "urgencia": "30 días",
+    "descripcion": "Financiar remuneraciones y combustible mientras se cobran facturas a 60 días de un cliente minero."
+  },
+  "empresa": {
+    "giro": "Transporte de carga",
+    "antiguedad_meses": 40,
+    "ventas_anuales": 420000000,
+    "ebitda_anual": 55000000,
+    "trabajadores": 18,
+    "vende_a_credito": true,
+    "principales_clientes": ["Minera grande", "Distribuidora regional"]
+  },
+  "deudas": {
+    "deuda_financiera_total": 140000000,
+    "cuotas_mensuales": 6500000,
+    "morosidad": "ninguna",
+    "deuda_tributaria": false
+  },
+  "garantias": {
+    "propiedades": [
+      {"descripcion": "Bodega en Quilicura", "valor": 250000000, "deuda": 80000000}
+    ],
+    "vehiculos_maquinaria": 300000000,
+    "pie_disponible": 0,
+    "valor_propiedad_objetivo": 0,
+    "aval": true
+  },
+  "documentos": [
+    "carpeta_tributaria",
+    "balances",
+    "escritura_sociedad",
+    "facturas",
+    "informe_comercial"
+  ]
+}
